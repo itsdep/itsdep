@@ -1,1 +1,1 @@
-<img src="gora.jpg" width="100%" alt="A cat in sunglasses codes on top of a summer mountain. Camps below: dedraw, and one more coming soon.">
+<p><img src="1-cat.jpg" width="100%" align="top" alt="dep: a cat in sunglasses codes on top of a summer mountain"><a href="https://t.me/HAKPblJLO"><img src="2-telegram.jpg" width="100%" align="top" alt="Telegram"></a><img src="3-camps.jpg" width="100%" align="top" alt="Camps below: dedraw, and one more coming soon"></p>
